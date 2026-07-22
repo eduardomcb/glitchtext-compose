@@ -72,7 +72,7 @@ mavenPublishing {
 
     pom {
         name.set("GlitchText Compose")
-        description.set("A highly optimized, realistic digital glitch effect for Jetpack Compose.")
+        description.set("A pure Compose Multiplatform library for text rendering with a digital glitch effect and chromatic aberration.")
         inceptionYear.set("2026")
         url.set("https://github.com/eduardomcb/glitchtext-compose")
 

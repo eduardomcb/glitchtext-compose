@@ -21,7 +21,7 @@ import kotlinx.coroutines.isActive
 import kotlin.random.Random
 
 /**
- * Displays text with a realistic and highly optimized Glitch (digital failure) effect.
+ * Displays text with a digital glitch effect and chromatic aberration using Compose Canvas rendering.
  *
  * @param text The text to be displayed.
  * @param modifier The modifier to be applied to the container.
